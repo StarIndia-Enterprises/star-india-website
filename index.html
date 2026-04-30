@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Star India Enterprises — Induction Furnace Spare Parts</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --red: #D13410;
+  --red2: #E83C14;
+  --black: #0C0C0C;
+  --ink: #1A1A1A;
+  --ink2: #3A3A3A;
+  --muted: #767676;
+  --line: #E2E2E2;
+  --line2: #EBEBEB;
+  --bg: #FFFFFF;
+  --bg2: #F7F6F4;
+  --bg3: #F0EEE9;
+  --green: #25D366;
+  --tag-bg: #F0EEE9;
+  --tag-color: #3A3A3A;
+  --ff: 'Playfair Display', serif;
+  --fb: 'Lora', serif;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 15px; line-height: 1.6; overflow-x: hidden; }
+
+/* ── TOPBAR ── */
+.topbar { background: var(--ink); color: rgba(255,255,255,0.55); font-size: 12px; padding: 8px 48px; display: flex; justify-content: space-between; align-items: center; letter-spacing: 0.3px; }
+.topbar a { color: rgba(255,255,255,0.55); text-decoration: none; }
+.topbar a:hover { color: white; }
+.topbar-right { display: flex; gap: 20px; align-items: center; }
+.verified-tag { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); padding: 2px 10px; font-size: 10px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #9FCA8F; }
+
+/* ── NAV ── */
+nav { position: sticky; top: 0; z-index: 200; background: var(--bg); border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; padding: 0 48px; height: 68px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-mark { width: 34px; height: 34px; background: var(--red); display: flex; align-items: center; justify-content: center; font-family: var(--ff); font-weight: 800; font-size: 15px; color: white; }
+.logo-name { font-family: var(--ff); font-weight: 700; font-size: 15px; color: var(--ink); letter-spacing: -0.2px; line-height: 1.1; }
+.logo-sub { font-family: var(--fb); font-weight: 300; font-size: 10px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; display: block; }
+.nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
+.nav-links a { font-family: var(--fb); font-size: 14px; font-weight: 400; color: var(--ink2); text-decoration: none; letter-spacing: 0.1px; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--ink); }
+.nav-links a.active { font-weight: 500; }
+.nav-end { display: flex; align-items: center; gap: 10px; }
+.btn-call { display: flex; align-items: center; gap: 7px; font-family: var(--fb); font-size: 13px; font-weight: 500; color: var(--ink); text-decoration: none; border: 1px solid var(--line); padding: 8px 18px; transition: border-color 0.2s; }
+.btn-call:hover { border-color: var(--ink2); }
+.btn-wa-nav { display: flex; align-items: center; gap: 7px; background: var(--green); color: white; font-family: var(--fb); font-size: 13px; font-weight: 600; padding: 9px 18px; text-decoration: none; transition: filter 0.2s; }
+.btn-wa-nav:hover { filter: brightness(1.08); }
+.btn-cta-nav { background: var(--red); color: white; font-family: var(--fb); font-size: 13px; font-weight: 600; padding: 10px 22px; text-decoration: none; letter-spacing: 0.2px; transition: background 0.2s; }
+.btn-cta-nav:hover { background: var(--red2); }
+
+/* ── HERO ── */
+.hero { position: relative; background: var(--ink); overflow: hidden; min-height: 92vh; display: flex; align-items: stretch; }
+.hero-bg-text { position: absolute; top: -10px; left: -10px; right: -10px; font-family: var(--ff); font-weight: 800; font-size: clamp(120px, 18vw, 220px); color: rgba(255,255,255,0.03); text-transform: uppercase; letter-spacing: -4px; line-height: 0.85; pointer-events: none; z-index: 0; white-space: nowrap; }
+.hero-grid-line { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 80px 80px; z-index: 0; }
+.hero-inner { position: relative; z-index: 2; width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+.hero-left { padding: 80px 48px 80px; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid rgba(255,255,255,0.07); }
+.hero-eyebrow { font-family: var(--fb); font-size: 11px; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; color: var(--red); margin-bottom: 32px; display: flex; align-items: center; gap: 10px; }
+.hero-eyebrow::before { content: ''; width: 20px; height: 1px; background: var(--red); display: inline-block; }
+.hero-h1 { font-family: var(--ff); font-weight: 800; font-size: clamp(48px, 6.5vw, 86px); line-height: 0.95; letter-spacing: -1px; color: white; margin-bottom: 36px; }
+.hero-h1 .accent { color: var(--red); }
+.hero-h1 .line2 { color: rgba(255,255,255,0.35); }
+.hero-sub { font-family: var(--fb); font-size: 16px; font-weight: 300; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 400px; margin-bottom: 48px; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-hero-primary { background: var(--red); color: white; font-family: var(--fb); font-size: 14px; font-weight: 600; padding: 14px 32px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; letter-spacing: 0.2px; transition: background 0.2s; }
+.btn-hero-primary:hover { background: var(--red2); }
+.btn-hero-ghost { background: transparent; color: rgba(255,255,255,0.7); font-family: var(--fb); font-size: 14px; font-weight: 400; padding: 14px 28px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.15); transition: all 0.2s; }
+.btn-hero-ghost:hover { border-color: rgba(255,255,255,0.4); color: white; }
+.hero-stats-row { display: flex; gap: 40px; margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); }
+.hstat { }
+.hstat-n { font-family: var(--ff); font-weight: 800; font-size: 28px; color: white; display: block; line-height: 1; }
+.hstat-l { font-size: 11px; color: rgba(255,255,255,0.35); letter-spacing: 1px; text-transform: uppercase; display: block; margin-top: 4px; }
+.hero-right { position: relative; display: flex; align-items: center; justify-content: center; padding: 60px 48px; }
+.hero-product-glow { position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(209,52,16,0.2) 0%, transparent 65%); border-radius: 50%; }
+.hero-product-svg { position: relative; z-index: 2; filter: drop-shadow(0 32px 80px rgba(0,0,0,0.7)) drop-shadow(0 0 40px rgba(209,52,16,0.25)); width: clamp(260px, 28vw, 380px); }
+.hero-tag-float { position: absolute; top: 30%; right: 48px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(8px); padding: 14px 18px; }
+.htf-label { font-size: 10px; color: rgba(255,255,255,0.4); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; }
+.htf-val { font-family: var(--ff); font-weight: 700; font-size: 14px; color: white; }
+.hero-meta-row { position: absolute; bottom: 0; left: 0; right: 0; border-top: 1px solid rgba(255,255,255,0.07); display: flex; }
+.hero-meta-item { flex: 1; padding: 18px 24px; border-right: 1px solid rgba(255,255,255,0.07); display: flex; align-items: center; gap: 10px; }
+.hero-meta-item:last-child { border-right: none; }
+.hmi-dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; flex-shrink: 0; }
+.hmi-text { font-size: 12px; color: rgba(255,255,255,0.4); font-weight: 300; }
+.hmi-text strong { color: rgba(255,255,255,0.7); font-weight: 500; }
+
+/* ── TICKER ── */
+.ticker { background: var(--red); padding: 11px 0; overflow: hidden; white-space: nowrap; }
+.ticker-inner { display: inline-flex; animation: ticker 35s linear infinite; }
+.ticker-item { font-family: var(--ff); font-weight: 600; font-size: 13px; letter-spacing: 0.5px; text-transform: uppercase; color: rgba(255,255,255,0.9); padding: 0 36px; }
+.ticker-dot { color: rgba(255,255,255,0.4); font-size: 8px; }
+@keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+/* ── SECTION BASE ── */
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 48px; }
+.sec-label { font-family: var(--fb); font-size: 11px; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; color: var(--red); margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+.sec-label::before { content: ''; width: 20px; height: 1px; background: var(--red); display: inline-block; }
+.sec-title { font-family: var(--ff); font-weight: 800; font-size: clamp(32px, 4vw, 54px); line-height: 1.0; letter-spacing: -0.5px; color: var(--ink); margin-bottom: 24px; }
+.sec-desc { font-family: var(--fb); font-size: 16px; font-weight: 300; color: var(--muted); line-height: 1.7; max-width: 520px; }
+
+/* ── VALUES SECTION ── */
+.values-section { padding: 100px 0; border-bottom: 1px solid var(--line); }
+.values-layout { display: grid; grid-template-columns: 1fr 1.6fr; gap: 100px; align-items: start; }
+.values-left { }
+.values-right { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.value-item { padding: 32px; border-top: 1px solid var(--line); }
+.value-item:nth-child(odd) { border-right: 1px solid var(--line); }
+.value-n { font-family: var(--ff); font-weight: 800; font-size: 44px; color: var(--ink); line-height: 1; margin-bottom: 8px; letter-spacing: -1px; }
+.value-n span { color: var(--red); }
+.value-title { font-family: var(--ff); font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 8px; }
+.value-desc { font-family: var(--fb); font-size: 13px; font-weight: 300; color: var(--muted); line-height: 1.6; }
+.values-cta-row { display: flex; gap: 12px; margin-top: 40px; }
+
+/* ── CATEGORIES ── */
+.categories-section { padding: 100px 0; border-bottom: 1px solid var(--line); background: var(--bg2); }
+.cat-list { margin-top: 56px; display: flex; flex-direction: column; }
+.cat-row { display: grid; grid-template-columns: 80px 1fr 1fr auto; align-items: center; gap: 24px; padding: 22px 0; border-top: 1px solid var(--line); cursor: pointer; transition: background 0.15s; position: relative; }
+.cat-row:last-child { border-bottom: 1px solid var(--line); }
+.cat-row:hover { background: var(--bg); margin: 0 -24px; padding: 22px 24px; }
+.cat-row:hover .cat-row-arrow { opacity: 1; transform: translateX(0); }
+.cat-num { font-family: var(--ff); font-weight: 700; font-size: 13px; color: rgba(0,0,0,0.18); letter-spacing: 1px; }
+.cat-row-name { font-family: var(--ff); font-weight: 700; font-size: 20px; color: var(--ink); letter-spacing: -0.5px; }
+.cat-row-desc { font-family: var(--fb); font-size: 13px; font-weight: 300; color: var(--muted); }
+.cat-row-tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.cat-tag { background: var(--tag-bg); color: var(--ink2); font-size: 11px; font-weight: 500; padding: 4px 10px; border-radius: 0; letter-spacing: 0.3px; }
+.cat-tag.red { background: var(--red); color: white; }
+.cat-row-arrow { font-size: 18px; color: var(--red); opacity: 0; transform: translateX(-6px); transition: all 0.2s; margin-left: 8px; }
+
+/* ── CATALOG ── */
+.catalog-section { padding: 0; }
+.catalog-header { padding: 80px 48px 40px; border-bottom: 1px solid var(--line); }
+.catalog-header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+.catalog-title { font-family: var(--ff); font-weight: 800; font-size: clamp(40px, 5.5vw, 72px); color: var(--ink); letter-spacing: -1px; line-height: 0.95; }
+.catalog-search-wrap { flex-shrink: 0; display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+.search-bar { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); padding: 10px 16px; background: var(--bg); width: 280px; }
+.search-bar input { border: none; outline: none; font-family: var(--fb); font-size: 14px; color: var(--ink); background: transparent; width: 100%; }
+.search-bar input::placeholder { color: var(--muted); }
+
+.catalog-body { display: grid; grid-template-columns: 260px 1fr; min-height: 60vh; }
+.sidebar { border-right: 1px solid var(--line); padding: 32px 28px; position: sticky; top: 68px; height: calc(100vh - 68px); overflow-y: auto; }
+.sidebar-section { margin-bottom: 32px; border-bottom: 1px solid var(--line2); padding-bottom: 28px; }
+.sidebar-section:last-child { border-bottom: none; }
+.sidebar-label { font-family: var(--fb); font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+.filter-item { display: flex; align-items: center; gap: 10px; padding: 6px 0; cursor: pointer; transition: color 0.15s; }
+.filter-item:hover .fi-name { color: var(--ink); }
+.fi-box { width: 16px; height: 16px; border: 1.5px solid var(--line); flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: all 0.15s; }
+.fi-box.checked { background: var(--red); border-color: var(--red); }
+.fi-box.checked::after { content: '✓'; color: white; font-size: 10px; font-weight: 700; }
+.fi-name { font-family: var(--fb); font-size: 14px; color: var(--ink2); }
+.fi-count { font-family: var(--fb); font-size: 12px; color: var(--muted); margin-left: auto; }
+.active-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.active-filter { display: inline-flex; align-items: center; gap: 6px; background: var(--ink); color: white; font-size: 11px; font-weight: 500; padding: 5px 10px; cursor: pointer; }
+.active-filter:hover { background: var(--ink2); }
+
+.products-area { padding: 28px 40px; }
+.products-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line2); }
+.products-count { font-family: var(--fb); font-size: 13px; color: var(--muted); }
+.toolbar-right { display: flex; align-items: center; gap: 12px; }
+.sort-select { border: 1px solid var(--line); padding: 7px 12px; font-family: var(--fb); font-size: 13px; color: var(--ink); background: var(--bg); outline: none; cursor: pointer; }
+.view-btns { display: flex; gap: 2px; }
+.view-btn { width: 32px; height: 32px; border: 1px solid var(--line); background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--muted); transition: all 0.15s; }
+.view-btn.active, .view-btn:hover { background: var(--ink); color: white; border-color: var(--ink); }
+
+/* Product List Row */
+.product-row { display: grid; grid-template-columns: 200px 1fr auto; gap: 0; border-bottom: 1px solid var(--line2); transition: background 0.15s; }
+.product-row:hover { background: var(--bg2); }
+.product-row-img { padding: 24px; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--line2); position: relative; }
+.pr-badge { position: absolute; top: 12px; left: 12px; background: var(--red); color: white; font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 3px 8px; }
+.product-row-img svg { width: 110px; height: 110px; transition: transform 0.3s; }
+.product-row:hover .product-row-img svg { transform: scale(1.06); }
+.product-row-body { padding: 24px 28px; display: flex; flex-direction: column; justify-content: space-between; }
+.pr-tags { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+.pr-tag { font-size: 11px; font-weight: 500; padding: 3px 10px; letter-spacing: 0.3px; }
+.pr-tag.cat { background: var(--red); color: white; }
+.pr-tag.mat { background: var(--bg3); color: var(--ink2); }
+.pr-name { font-family: var(--ff); font-weight: 700; font-size: 19px; color: var(--ink); letter-spacing: -0.4px; margin-bottom: 6px; }
+.pr-desc { font-family: var(--fb); font-size: 14px; font-weight: 300; color: var(--muted); line-height: 1.5; margin-bottom: 12px; }
+.pr-specs { font-family: var(--fb); font-size: 12px; color: var(--muted); border-top: 1px solid var(--line2); padding-top: 10px; }
+.pr-actions-col { padding: 24px; display: flex; flex-direction: column; justify-content: center; gap: 10px; border-left: 1px solid var(--line2); min-width: 180px; }
+.pr-links { display: flex; gap: 16px; margin-top: 10px; }
+.pr-link { font-family: var(--fb); font-size: 12px; font-weight: 500; color: var(--ink2); text-decoration: none; display: flex; align-items: center; gap: 5px; transition: color 0.15s; border-bottom: 1px solid transparent; }
+.pr-link:hover { color: var(--red); border-bottom-color: var(--red); }
+.pr-quote-btn { background: var(--red); color: white; font-family: var(--fb); font-size: 12px; font-weight: 600; padding: 10px 16px; border: none; cursor: pointer; letter-spacing: 0.3px; text-align: center; width: 100%; transition: background 0.2s; }
+.pr-quote-btn:hover { background: var(--red2); }
+.pr-wa-btn { background: transparent; color: var(--green); font-family: var(--fb); font-size: 12px; font-weight: 500; padding: 9px 16px; border: 1px solid rgba(37,211,102,0.3); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; transition: all 0.15s; text-decoration: none; }
+.pr-wa-btn:hover { background: rgba(37,211,102,0.08); border-color: var(--green); }
+.pr-detail-link { font-family: var(--fb); font-size: 11px; font-weight: 400; color: var(--muted); text-align: center; cursor: pointer; text-decoration: underline; background: none; border: none; width: 100%; transition: color 0.15s; }
+.pr-detail-link:hover { color: var(--ink); }
+
+/* Grid view */
+.product-grid-view { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.pg-card { border-right: 1px solid var(--line2); border-bottom: 1px solid var(--line2); padding: 28px 24px; cursor: pointer; transition: background 0.15s; position: relative; }
+.pg-card:nth-child(3n) { border-right: none; }
+.pg-card:hover { background: var(--bg2); }
+.pg-img { height: 140px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+.pg-img svg { width: 90px; height: 90px; transition: transform 0.3s; }
+.pg-card:hover .pg-img svg { transform: scale(1.08); }
+.pg-badge { position: absolute; top: 16px; left: 16px; background: var(--red); color: white; font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 3px 8px; }
+.pg-tags { display: flex; gap: 5px; margin-bottom: 8px; flex-wrap: wrap; }
+.pg-name { font-family: var(--ff); font-weight: 700; font-size: 16px; color: var(--ink); letter-spacing: -0.3px; margin-bottom: 6px; line-height: 1.2; }
+.pg-desc { font-family: var(--fb); font-size: 12px; font-weight: 300; color: var(--muted); line-height: 1.5; margin-bottom: 16px; }
+.pg-actions { display: flex; gap: 8px; border-top: 1px solid var(--line2); padding-top: 14px; }
+.pg-q { background: var(--red); color: white; font-family: var(--fb); font-size: 11px; font-weight: 600; padding: 8px 14px; border: none; cursor: pointer; flex: 1; transition: background 0.2s; }
+.pg-q:hover { background: var(--red2); }
+.pg-wa { background: transparent; color: var(--green); font-size: 11px; font-weight: 500; padding: 8px 10px; border: 1px solid rgba(37,211,102,0.3); cursor: pointer; display: flex; align-items: center; gap: 4px; text-decoration: none; transition: all 0.15s; }
+.pg-wa:hover { background: rgba(37,211,102,0.08); }
+
+/* ── DISCOVERY ── */
+.discovery-section { padding: 80px 0; border-top: 1px solid var(--line); background: var(--bg2); }
+.discovery-scroll { display: flex; gap: 0; overflow-x: auto; margin-top: 40px; border-top: 1px solid var(--line); scrollbar-width: none; }
+.discovery-scroll::-webkit-scrollbar { display: none; }
+.disc-item { min-width: 200px; padding: 20px 22px; border-right: 1px solid var(--line); cursor: pointer; flex-shrink: 0; transition: background 0.15s; }
+.disc-item:hover { background: var(--bg); }
+.disc-item:hover .disc-name { color: var(--red); }
+.disc-cat { font-size: 10px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.disc-name { font-family: var(--ff); font-weight: 600; font-size: 14px; color: var(--ink); line-height: 1.2; transition: color 0.15s; }
+
+/* ── WORK SECTION ── */
+.work-section { padding: 100px 0; border-bottom: 1px solid var(--line); }
+.work-inner { display: grid; grid-template-columns: 1fr 340px 1fr; gap: 60px; align-items: start; }
+.work-features { display: flex; flex-direction: column; gap: 0; }
+.work-feat { padding: 24px 0; border-bottom: 1px solid var(--line2); display: flex; gap: 20px; align-items: flex-start; }
+.wf-icon { width: 36px; height: 36px; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--red); flex-shrink: 0; margin-top: 2px; }
+.wf-title { font-family: var(--ff); font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 4px; }
+.wf-desc { font-family: var(--fb); font-size: 13px; font-weight: 300; color: var(--muted); line-height: 1.6; }
+.work-img-col { }
+.work-img-card { background: var(--bg3); height: 400px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.work-img-label { position: absolute; bottom: 0; left: 0; right: 0; background: var(--ink); padding: 16px 20px; }
+.wil-title { font-family: var(--ff); font-weight: 700; font-size: 15px; color: white; }
+.wil-sub { font-family: var(--fb); font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 2px; }
+.work-actions { display: flex; gap: 12px; margin-top: 28px; }
+
+/* ── ABOUT ── */
+.about-section { padding: 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; }
+.about-img-panel { background: var(--ink); min-height: 560px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.about-img-bg-text { position: absolute; font-family: var(--ff); font-weight: 800; font-size: 180px; color: rgba(255,255,255,0.03); letter-spacing: -5px; line-height: 0.85; pointer-events: none; }
+.about-svg-pos { position: relative; z-index: 2; }
+.about-text-panel { padding: 80px 60px; display: flex; flex-direction: column; justify-content: center; }
+.about-points { margin-top: 36px; display: flex; flex-direction: column; gap: 0; }
+.apoint { padding: 20px 0; border-bottom: 1px solid var(--line); display: flex; gap: 18px; }
+.apoint:first-child { border-top: 1px solid var(--line); }
+.ap-num { font-family: var(--ff); font-weight: 700; font-size: 13px; color: var(--red); margin-top: 2px; flex-shrink: 0; width: 24px; }
+.ap-title { font-family: var(--ff); font-weight: 600; font-size: 16px; color: var(--ink); margin-bottom: 4px; }
+.ap-desc { font-family: var(--fb); font-size: 14px; font-weight: 300; color: var(--muted); line-height: 1.6; }
+.about-biz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 40px; border: 1px solid var(--line); }
+.abiz { padding: 18px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.abiz:nth-child(even) { border-right: none; }
+.abiz:nth-last-child(-n+2) { border-bottom: none; }
+.abiz-label { font-family: var(--fb); font-size: 10px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.abiz-val { font-family: var(--ff); font-weight: 700; font-size: 16px; color: var(--ink); }
+
+/* ── CTA STRIP ── */
+.cta-strip { background: var(--red); padding: 72px 48px; position: relative; overflow: hidden; }
+.cta-strip-pattern { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px); background-size: 48px 48px; }
+.cta-inner { max-width: 1280px; margin: 0 auto; position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+.cta-title { font-family: var(--ff); font-weight: 800; font-size: clamp(32px, 4.5vw, 56px); color: white; letter-spacing: -1.5px; line-height: 0.93; }
+.cta-btns { display: flex; gap: 12px; flex-shrink: 0; flex-wrap: wrap; }
+.btn-white { background: white; color: var(--red); font-family: var(--fb); font-size: 13px; font-weight: 700; padding: 14px 28px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: transform 0.1s; }
+.btn-white:hover { transform: translateY(-1px); }
+.btn-wa-cta { background: rgba(255,255,255,0.12); color: white; font-family: var(--fb); font-size: 13px; font-weight: 500; padding: 14px 24px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.25); transition: background 0.2s; }
+.btn-wa-cta:hover { background: rgba(255,255,255,0.2); }
+
+/* ── CONTACT ── */
+.contact-section { padding: 100px 0; border-bottom: 1px solid var(--line); }
+.contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+.contact-info-list { margin-top: 40px; display: flex; flex-direction: column; gap: 0; }
+.ci-row { display: flex; gap: 20px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--line2); }
+.ci-row:first-child { border-top: 1px solid var(--line2); }
+.ci-icon { width: 38px; height: 38px; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--red); flex-shrink: 0; font-size: 16px; }
+.ci-label { font-family: var(--fb); font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.ci-val { font-family: var(--fb); font-size: 15px; color: var(--ink); }
+.form-title { font-family: var(--ff); font-weight: 800; font-size: 36px; color: var(--ink); letter-spacing: -1px; margin-bottom: 32px; }
+.form-grid { display: flex; flex-direction: column; gap: 14px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-label { font-family: var(--fb); font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.form-input { border: 1px solid var(--line); padding: 11px 14px; font-family: var(--fb); font-size: 14px; color: var(--ink); background: var(--bg); outline: none; transition: border-color 0.2s; }
+.form-input:focus { border-color: var(--ink2); }
+.form-input::placeholder { color: #BDBDBD; }
+textarea.form-input { resize: vertical; min-height: 90px; }
+.btn-submit { background: var(--red); color: white; font-family: var(--fb); font-size: 14px; font-weight: 600; padding: 15px 32px; border: none; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: background 0.2s; width: 100%; justify-content: center; }
+.btn-submit:hover { background: var(--red2); }
+
+/* ── FOOTER ── */
+footer { background: var(--ink); padding: 64px 48px 28px; }
+.footer-inner { max-width: 1280px; margin: 0 auto; }
+.footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.footer-desc { font-family: var(--fb); font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.35); line-height: 1.7; margin-top: 16px; max-width: 280px; }
+.footer-gst { font-size: 11px; color: #9FCA8F; margin-top: 16px; font-weight: 500; }
+.footer-col-title { font-family: var(--fb); font-size: 10px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 20px; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-family: var(--fb); font-size: 14px; font-weight: 300; transition: color 0.2s; }
+.footer-links a:hover { color: rgba(255,255,255,0.85); }
+.footer-bottom { padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer-copy { font-family: var(--fb); font-size: 12px; color: rgba(255,255,255,0.25); }
+
+/* ── WA STICKY ── */
+.wa-sticky { position: fixed; bottom: 28px; right: 28px; z-index: 500; width: 54px; height: 54px; background: var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.2s, box-shadow 0.2s; }
+.wa-sticky:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
+.wa-tip { position: absolute; right: 66px; background: var(--ink); color: white; font-family: var(--fb); font-size: 12px; padding: 6px 12px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+.wa-sticky:hover .wa-tip { opacity: 1; }
+
+/* ── MODAL ── */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 1000; display: none; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(2px); }
+.modal-overlay.open { display: flex; }
+.modal { background: var(--bg); max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; position: relative; border: 1px solid var(--line); }
+.modal-close { position: absolute; top: 16px; right: 16px; background: var(--bg2); border: none; color: var(--ink2); width: 32px; height: 32px; cursor: pointer; font-size: 16px; z-index: 10; transition: background 0.15s; }
+.modal-close:hover { background: var(--line); }
+.modal-body { display: grid; grid-template-columns: 200px 1fr; }
+.modal-img-area { background: var(--bg2); display: flex; align-items: center; justify-content: center; padding: 32px; min-height: 200px; border-right: 1px solid var(--line); }
+.modal-text-area { padding: 28px 24px; }
+.modal-product-cat { font-family: var(--fb); font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
+.modal-product-name { font-family: var(--ff); font-weight: 800; font-size: 22px; color: var(--ink); margin-bottom: 10px; letter-spacing: -0.5px; line-height: 1.1; }
+.modal-sold-by { font-family: var(--fb); font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+.modal-sold-by strong { color: var(--red); }
+.modal-specs-list { display: flex; flex-direction: column; gap: 0; margin-bottom: 20px; }
+.mspec-row { display: flex; gap: 12px; font-size: 13px; padding: 9px 0; border-bottom: 1px solid var(--line2); }
+.mspec-label { color: var(--muted); min-width: 130px; font-weight: 300; }
+.mspec-val { color: var(--ink); font-weight: 500; }
+.modal-actions-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.modal-footer { padding: 20px 24px; background: var(--bg2); border-top: 1px solid var(--line); }
+.modal-footer-label { font-family: var(--fb); font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; display: block; }
+.modal-quote-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.modal-phone-input { border: 1px solid var(--line); padding: 10px 14px; font-family: var(--fb); font-size: 14px; color: var(--ink); outline: none; transition: border-color 0.2s; }
+.modal-phone-input:focus { border-color: var(--ink2); }
+.modal-phone-input::placeholder { color: #BDBDBD; }
+.modal-note { font-family: var(--fb); font-size: 11px; color: var(--muted); margin-top: 8px; }
+
+/* ── SCROLL ANIM ── */
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── MOBILE ── */
+@media(max-width: 900px) {
+  .topbar { padding: 6px 20px; font-size: 11px; }
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .hero-left { padding: 80px 24px 60px; }
+  .hero-meta-row { display: none; }
+  .wrap { padding: 0 20px; }
+  .values-layout { grid-template-columns: 1fr; gap: 48px; }
+  .values-right { grid-template-columns: 1fr 1fr; }
+  .catalog-header { padding: 40px 20px 24px; }
+  .catalog-body { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .products-area { padding: 16px 20px; }
+  .product-row { grid-template-columns: 1fr; }
+  .pr-actions-col { border-left: none; border-top: 1px solid var(--line2); flex-direction: row; flex-wrap: wrap; }
+  .cat-row { grid-template-columns: 40px 1fr; }
+  .cat-row-desc, .cat-row-tags { display: none; }
+  .work-inner { grid-template-columns: 1fr; }
+  .work-img-col { display: none; }
+  .about-section { grid-template-columns: 1fr; }
+  .about-img-panel { display: none; }
+  .about-text-panel { padding: 60px 24px; }
+  .cta-strip { padding: 48px 20px; }
+  .cta-inner { flex-direction: column; align-items: flex-start; }
+  .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+  .contact-section { padding: 60px 0; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 36px; }
+  footer { padding: 48px 20px 24px; }
+  .modal-body { grid-template-columns: 1fr; }
+  .modal-img-area { border-right: none; border-bottom: 1px solid var(--line); }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div style="display:flex;gap:20px;align-items:center;">
+    <span>📍 Pan-India Supply</span>
+    <span>🕐 Mon–Sat · 9 AM – 6:30 PM</span>
+    <span>84% Response Rate</span>
+  </div>
+  <div class="topbar-right">
+    <span class="verified-tag">✓ GST Verified</span>
+    <a href="tel:+919893070906">📞 Call Now</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#" class="logo">
+    <div class="logo-mark">SI</div>
+    <div>
+      <div class="logo-name">Star India Enterprises</div>
+      <span class="logo-sub">Induction Furnace Specialists</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#work">What We Do</a></li>
+    <li><a href="#catalog" class="active">Catalog</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <div class="nav-end">
+    <a href="tel:+919893070906" class="btn-call">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-.94-8.58A2 2 0 014.11.24h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006.72 6.72l1.06-1.06a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      Call
+    </a>
+    <a href="https://wa.me/919893070906" class="btn-wa-nav" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a href="#contact" class="btn-cta-nav">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg-text">INDUSTRIAL<br>FURNACE</div>
+  <div class="hero-grid-line"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div>
+        <div class="hero-eyebrow">Trusted Industrial Supplier · Pan India</div>
+        <h1 class="hero-h1">
+          Precision<br>
+          <span class="accent">Parts.</span><br>
+          <span class="line2">Ready to Supply.</span>
+        </h1>
+        <p class="hero-sub">Your single-source catalog for induction furnace spare parts, panel components, water system spares, and industrial materials.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn-hero-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Browse Catalog
+          </a>
+          <a href="#contact" class="btn-hero-ghost">Request a Quote</a>
+        </div>
+        <div class="hero-stats-row">
+          <div class="hstat"><span class="hstat-n">145+</span><span class="hstat-l">Products</span></div>
+          <div style="width:1px;background:rgba(255,255,255,0.1)"></div>
+          <div class="hstat"><span class="hstat-n">12</span><span class="hstat-l">Categories</span></div>
+          <div style="width:1px;background:rgba(255,255,255,0.1)"></div>
+          <div class="hstat"><span class="hstat-n">B2B</span><span class="hstat-l">Specialist</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-product-glow"></div>
+      <div class="hero-tag-float">
+        <div class="htf-label">Flagship Product</div>
+        <div class="htf-val">Induction Coil</div>
+      </div>
+      <svg class="hero-product-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="copper-h" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#7B3F10"/>
+            <stop offset="30%" stop-color="#CD7F32"/>
+            <stop offset="70%" stop-color="#B8860B"/>
+            <stop offset="100%" stop-color="#8B6914"/>
+          </linearGradient>
+          <linearGradient id="cap-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#5A5A5A"/>
+            <stop offset="100%" stop-color="#2A2A2A"/>
+          </linearGradient>
+          <filter id="glow-hero"><feGaussianBlur stdDeviation="8" result="blur"/><feComposite in="SourceGraphic" in2="blur" operator="over"/></filter>
+        </defs>
+        <!-- Outer glow -->
+        <ellipse cx="200" cy="240" rx="100" ry="20" fill="rgba(209,52,16,0.25)" filter="url(#glow-hero)"/>
+        <!-- End cap bottom -->
+        <rect x="100" y="305" width="200" height="20" rx="6" fill="url(#cap-grad)"/>
+        <!-- Coil body -->
+        <rect x="108" y="75" width="184" height="230" rx="6" fill="#1A1A1A" stroke="#2E2E2E" stroke-width="2"/>
+        <!-- Copper windings -->
+        <rect x="116" y="86" width="168" height="16" rx="4" fill="url(#copper-h)"/>
+        <rect x="116" y="106" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.95"/>
+        <rect x="116" y="126" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.9"/>
+        <rect x="116" y="146" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.85"/>
+        <rect x="116" y="166" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.9"/>
+        <rect x="116" y="186" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.95"/>
+        <rect x="116" y="206" width="168" height="16" rx="4" fill="url(#copper-h)"/>
+        <rect x="116" y="226" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.95"/>
+        <rect x="116" y="246" width="168" height="16" rx="4" fill="url(#copper-h)" opacity="0.9"/>
+        <rect x="116" y="266" width="168" height="16" rx="4" fill="url(#copper-h)"/>
+        <!-- Water channel highlight -->
+        <line x1="120" y1="94" x2="280" y2="94" stroke="rgba(100,180,255,0.2)" stroke-width="1.5"/>
+        <line x1="120" y1="114" x2="280" y2="114" stroke="rgba(100,180,255,0.15)" stroke-width="1"/>
+        <!-- End cap top -->
+        <rect x="100" y="68" width="200" height="18" rx="6" fill="url(#cap-grad)"/>
+        <!-- Water terminals -->
+        <rect x="84" y="100" width="24" height="36" rx="4" fill="#444"/>
+        <circle cx="96" cy="118" r="6" fill="#4A88CA"/>
+        <rect x="292" y="258" width="24" height="36" rx="4" fill="#444"/>
+        <circle cx="304" cy="276" r="6" fill="#4A88CA"/>
+        <!-- Glow border -->
+        <rect x="108" y="75" width="184" height="230" rx="6" fill="none" stroke="rgba(209,52,16,0.35)" stroke-width="1.5"/>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-meta-row">
+    <div class="hero-meta-item"><div class="hmi-dot"></div><div class="hmi-text"><strong>GST Verified</strong> Supplier</div></div>
+    <div class="hero-meta-item"><div class="hmi-dot"></div><div class="hmi-text"><strong>All Major Brands</strong> Compatible</div></div>
+    <div class="hero-meta-item"><div class="hmi-dot"></div><div class="hmi-text"><strong>Fast Supply</strong> Pan India</div></div>
+    <div class="hero-meta-item"><div class="hmi-dot"></div><div class="hmi-text"><strong>Technical Support</strong> Included</div></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="ticker-item">Induction Furnace Coils</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">IGBT Modules</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Capacitors</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Heat Exchangers</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">FRP Sheets</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Thyristors & Diodes</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Ceramic Fiber Products</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Magnetic Yoke</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Mica Sheets</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Rubber & PTFE</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Water Cooled Cables</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Overhead Crane Spares</span><span class="ticker-dot">◆</span>
+    <!-- duplicate for loop -->
+    <span class="ticker-item">Induction Furnace Coils</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">IGBT Modules</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Capacitors</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Heat Exchangers</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">FRP Sheets</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Thyristors & Diodes</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Ceramic Fiber Products</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Magnetic Yoke</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Mica Sheets</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Rubber & PTFE</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Water Cooled Cables</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Overhead Crane Spares</span><span class="ticker-dot">◆</span>
+  </div>
+</div>
+
+<!-- VALUES -->
+<section class="values-section" id="values">
+  <div class="wrap">
+    <div class="values-layout">
+      <div class="values-left reveal">
+        <div class="sec-label">Why Star India</div>
+        <div class="sec-title">The Work Behind<br>the Parts<br>You Trust</div>
+        <p class="sec-desc" style="margin-top:20px;">We make industrial sourcing simpler — from supply to support, with accuracy every step of the way.</p>
+        <div class="values-cta-row">
+          <a href="#catalog" class="btn-hero-primary" style="font-size:13px; padding:12px 24px;">View Catalog</a>
+          <a href="#work" style="font-size:13px; padding:12px 24px; font-family:var(--fb); color:var(--ink2); text-decoration:none; display:inline-flex; align-items:center; gap:6px; border-bottom: 1px solid var(--line);">Our Services ↗</a>
+        </div>
+      </div>
+      <div class="values-right reveal">
+        <div class="value-item">
+          <div class="value-n">145<span>+</span></div>
+          <div class="value-title">Wide Product Range</div>
+          <div class="value-desc">Every spare part for induction melting operations — coils, IGBT, capacitors, water system, insulation and more.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-n" style="font-size:36px;">Fast</div>
+          <div class="value-title">Quick Supply</div>
+          <div class="value-desc">Minimise furnace downtime. Critical components dispatched fast. Pan-India delivery.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-n" style="font-size:36px;">Best</div>
+          <div class="value-title">Competitive Pricing</div>
+          <div class="value-desc">Trade-friendly pricing. Bulk order discounts. OEM and aftermarket options both available.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-n" style="font-size:36px;">Deep</div>
+          <div class="value-title">Industry Expertise</div>
+          <div class="value-desc">Technical team helps match components to exact specs. Inductotherm, Electrotherm, Ajax compatible.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES LIST -->
+<section class="categories-section" id="categories">
+  <div class="wrap">
+    <div class="sec-label">Browse by Category</div>
+    <div class="sec-title">Every System.<br>Every Component.</div>
+    <div class="cat-list reveal">
+      <div class="cat-row" onclick="filterCat('core')">
+        <div class="cat-num">01</div>
+        <div class="cat-row-name">Furnace Core Components</div>
+        <div class="cat-row-desc">Induction coils, magnetic yokes, crucible supports — the heart of your furnace operation.</div>
+        <div class="cat-row-tags"><span class="cat-tag">7 Products</span><span class="cat-tag red">Core</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+      <div class="cat-row" onclick="filterCat('electrical')">
+        <div class="cat-num">02</div>
+        <div class="cat-row-name">Panel & Electrical Components</div>
+        <div class="cat-row-desc">IGBT modules, thyristors, capacitors, fuses, rectifiers and panel meters.</div>
+        <div class="cat-row-tags"><span class="cat-tag">31 Products</span><span class="cat-tag red">Electrical</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+      <div class="cat-row" onclick="filterCat('cooling')">
+        <div class="cat-num">03</div>
+        <div class="cat-row-name">Water System Spares</div>
+        <div class="cat-row-desc">Heat exchangers, flow switches, cooling towers, hoses — full water circuit coverage.</div>
+        <div class="cat-row-tags"><span class="cat-tag">21 Products</span><span class="cat-tag red">Cooling</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+      <div class="cat-row" onclick="filterCat('insulation')">
+        <div class="cat-num">04</div>
+        <div class="cat-row-name">Insulation Materials</div>
+        <div class="cat-row-desc">FRP sheets, mica sheets, ceramic fibre, coil inter-turn insulation and more.</div>
+        <div class="cat-row-tags"><span class="cat-tag">27 Products</span><span class="cat-tag red">Insulation</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+      <div class="cat-row" onclick="filterCat('fibre')">
+        <div class="cat-num">05</div>
+        <div class="cat-row-name">Ceramic & Fibre Products</div>
+        <div class="cat-row-desc">Ceramic rope, cloth, tape and blanket rated up to 1200°C.</div>
+        <div class="cat-row-tags"><span class="cat-tag">7 Products</span><span class="cat-tag red">High-Temp</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+      <div class="cat-row" onclick="filterCat('rubber')">
+        <div class="cat-num">06</div>
+        <div class="cat-row-name">Rubber & PTFE Products</div>
+        <div class="cat-row-desc">Neoprene, nitrile, silicone rubber sheets and PTFE rods, sheets and tape.</div>
+        <div class="cat-row-tags"><span class="cat-tag">13 Products</span><span class="cat-tag red">Sealing</span></div>
+        <div class="cat-row-arrow">→</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section class="catalog-section" id="catalog">
+  <div class="catalog-header">
+    <div class="catalog-header-inner">
+      <div>
+        <div class="sec-label">Product Catalog</div>
+        <div class="catalog-title">Browse our<br>catalog</div>
+      </div>
+      <div class="catalog-search-wrap">
+        <div class="search-bar">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search for product names, code..." oninput="searchProducts(this.value)">
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;" id="active-filter-display"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="catalog-body">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-label">Filter By</div>
+        <div id="active-chips"></div>
+        <button onclick="clearFilters()" style="font-family:var(--fb);font-size:12px;color:var(--muted);background:none;border:none;cursor:pointer;padding:0;margin-top:4px;text-decoration:underline;">Remove all filters</button>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-label">Category</div>
+        <div class="filter-item" onclick="toggleFilter('core',this)"><div class="fi-box" id="fi-core"></div><div class="fi-name">Furnace Core</div><div class="fi-count">7</div></div>
+        <div class="filter-item" onclick="toggleFilter('electrical',this)"><div class="fi-box" id="fi-electrical"></div><div class="fi-name">Panel & Electrical</div><div class="fi-count">31</div></div>
+        <div class="filter-item" onclick="toggleFilter('cooling',this)"><div class="fi-box" id="fi-cooling"></div><div class="fi-name">Water System</div><div class="fi-count">21</div></div>
+        <div class="filter-item" onclick="toggleFilter('insulation',this)"><div class="fi-box" id="fi-insulation"></div><div class="fi-name">Insulation</div><div class="fi-count">27</div></div>
+        <div class="filter-item" onclick="toggleFilter('fibre',this)"><div class="fi-box" id="fi-fibre"></div><div class="fi-name">Ceramic & Fibre</div><div class="fi-count">7</div></div>
+        <div class="filter-item" onclick="toggleFilter('rubber',this)"><div class="fi-box" id="fi-rubber"></div><div class="fi-name">Rubber & PTFE</div><div class="fi-count">13</div></div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-label">Availability</div>
+        <div class="filter-item"><div class="fi-box checked"></div><div class="fi-name">In Stock</div><div class="fi-count">145</div></div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-label">Brand Compatibility</div>
+        <div class="filter-item"><div class="fi-box"></div><div class="fi-name">Inductotherm</div></div>
+        <div class="filter-item"><div class="fi-box"></div><div class="fi-name">Electrotherm</div></div>
+        <div class="filter-item"><div class="fi-box"></div><div class="fi-name">Ajax</div></div>
+        <div class="filter-item"><div class="fi-box"></div><div class="fi-name">All Brands</div></div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS AREA -->
+    <div class="products-area">
+      <div class="products-toolbar">
+        <div class="products-count" id="products-count">Showing all products</div>
+        <div class="toolbar-right">
+          <select class="sort-select">
+            <option>Featured</option>
+            <option>Name A–Z</option>
+            <option>Category</option>
+          </select>
+          <div class="view-btns">
+            <button class="view-btn active" id="list-btn" onclick="setView('list')" title="List view">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            </button>
+            <button class="view-btn" id="grid-btn" onclick="setView('grid')" title="Grid view">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIST VIEW -->
+      <div id="list-view">
+        <!-- P1: Induction Coil -->
+        <div class="product-row reveal" data-cat="core" data-name="induction melting furnace coil">
+          <div class="product-row-img">
+            <div class="pr-badge">Flagship</div>
+            <svg viewBox="0 0 120 120"><defs><linearGradient id="cu1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7B3F10"/><stop offset="50%" stop-color="#CD7F32"/><stop offset="100%" stop-color="#8B6914"/></linearGradient></defs><rect x="25" y="12" width="70" height="96" rx="4" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><rect x="25" y="8" width="70" height="10" rx="3" fill="#444"/><rect x="25" y="102" width="70" height="10" rx="3" fill="#444"/><rect x="33" y="20" width="54" height="11" rx="3" fill="url(#cu1)"/><rect x="33" y="35" width="54" height="11" rx="3" fill="url(#cu1)" opacity=".9"/><rect x="33" y="50" width="54" height="11" rx="3" fill="url(#cu1)" opacity=".85"/><rect x="33" y="65" width="54" height="11" rx="3" fill="url(#cu1)" opacity=".9"/><rect x="33" y="80" width="54" height="11" rx="3" fill="url(#cu1)"/><rect x="14" y="25" width="11" height="20" rx="3" fill="#3A3A3A"/><circle cx="19" cy="35" r="4" fill="#4A88CA"/><rect x="95" y="75" width="11" height="20" rx="3" fill="#3A3A3A"/><circle cx="101" cy="85" r="4" fill="#4A88CA"/></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Furnace Core</span><span class="pr-tag mat">All Brands</span></div>
+              <div class="pr-name">Induction Melting Furnace Coil</div>
+              <div class="pr-desc">Hollow EC section copper coil, water-cooled. Custom fabricated for all KW ratings and furnace sizes. Compatible with all major brands.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Hollow EC Section · Water Cooled · All KW Ratings · Made in India</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Induction Melting Furnace Coil','Furnace Core Components',['Material','Hollow EC Section Copper'],['Cooling','Water Cooled'],['Compatibility','All Major Brands'],['Ratings','All KW Ratings']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Induction Melting Furnace Coil','Furnace Core Components',['Material','Hollow EC Section Copper'],['Cooling','Water Cooled'],['Compatibility','All Major Brands'],['Ratings','All KW Ratings'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Induction Melting Furnace Coil" class="pr-wa-btn" target="_blank">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+            <button class="pr-detail-link" onclick="openModal('Induction Melting Furnace Coil','Furnace Core Components',['Material','Hollow EC Section Copper'],['Cooling','Water Cooled'],['Compatibility','All Major Brands'],['Ratings','All KW Ratings'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P2: IGBT -->
+        <div class="product-row reveal" data-cat="electrical" data-name="igbt module fz600r12ks4">
+          <div class="product-row-img">
+            <div class="pr-badge">In Stock</div>
+            <svg viewBox="0 0 120 120"><rect x="20" y="22" width="80" height="70" rx="3" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><rect x="28" y="30" width="64" height="26" rx="2" fill="#D13410" opacity=".75"/><text x="60" y="47" text-anchor="middle" fill="white" font-size="10" font-family="Syne,sans-serif" font-weight="800">IGBT</text><rect x="28" y="60" width="28" height="5" rx="1" fill="#222"/><rect x="62" y="60" width="30" height="5" rx="1" fill="#222"/><rect x="28" y="69" width="64" height="5" rx="1" fill="#1A1A1A"/><line x1="36" y1="92" x2="36" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/><line x1="60" y1="92" x2="60" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/><line x1="84" y1="92" x2="84" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Panel & Electrical</span><span class="pr-tag mat">1200V</span></div>
+              <div class="pr-name">IGBT Module FZ600R12KS4</div>
+              <div class="pr-desc">High power insulated gate bipolar transistor. Suitable for induction furnace inverter drives. Direct replacement for all major drive units.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Voltage: 1200V · Application: Furnace Inverter Drives · Usage: Industrial</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('IGBT Module FZ600R12KS4','Panel & Electrical',['Type','High Power IGBT'],['Voltage','1200V'],['Application','Furnace Inverter Drives'],['Country of Origin','Made in India']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('IGBT Module FZ600R12KS4','Panel & Electrical',['Type','High Power IGBT'],['Voltage','1200V'],['Application','Furnace Inverter Drives'],['Country of Origin','Made in India'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for IGBT Module FZ600R12KS4" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('IGBT Module FZ600R12KS4','Panel & Electrical',['Type','High Power IGBT'],['Voltage','1200V'],['Application','Furnace Inverter Drives'],['Country of Origin','Made in India'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P3: Thyristor -->
+        <div class="product-row reveal" data-cat="electrical" data-name="capsule thyristor scr">
+          <div class="product-row-img">
+            <svg viewBox="0 0 120 120"><ellipse cx="60" cy="60" rx="40" ry="40" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><ellipse cx="60" cy="60" rx="30" ry="30" fill="#1A1A1A" stroke="#D13410" stroke-width="1" opacity=".6"/><ellipse cx="60" cy="60" rx="18" ry="18" fill="#141414"/><circle cx="60" cy="60" r="7" fill="#D13410"/><text x="60" y="104" text-anchor="middle" fill="#777" font-size="8" font-family="Syne,sans-serif" letter-spacing="1">THYRISTOR</text></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Panel & Electrical</span><span class="pr-tag mat">600V–4500V</span></div>
+              <div class="pr-name">Capsule Thyristor / SCR</div>
+              <div class="pr-desc">600V–4500V range, 300A–2500A. Types: SCR, GTO, SCS. Diffused structure with centre amplifying gate. High DV/DT capability.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Voltage: 600V–4500V · Current: 300A–2500A · Types: SCR, GTO, SCS</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Capsule Thyristor / SCR','Panel & Electrical',['Voltage Range','600V – 4500V'],['Current Range','300A – 2500A'],['Types','SCR, GTO, SCS'],['Structure','Diffused, Centre Amplifying Gate']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Capsule Thyristor / SCR','Panel & Electrical',['Voltage Range','600V – 4500V'],['Current Range','300A – 2500A'],['Types','SCR, GTO, SCS'],['Structure','Diffused, Centre Amplifying Gate'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Capsule Thyristor SCR" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('Capsule Thyristor / SCR','Panel & Electrical',['Voltage Range','600V – 4500V'],['Current Range','300A – 2500A'],['Types','SCR, GTO, SCS'],['Structure','Diffused, Centre Amplifying Gate'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P4: Panel Meter -->
+        <div class="product-row reveal" data-cat="electrical" data-name="induction furnace panel meter">
+          <div class="product-row-img">
+            <div class="pr-badge">Available</div>
+            <svg viewBox="0 0 120 120"><rect x="18" y="22" width="84" height="66" rx="3" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><rect x="26" y="30" width="68" height="42" rx="2" fill="#080808"/><path d="M34 66 A 26 26 0 0 1 86 66" fill="none" stroke="#2A2A2A" stroke-width="2"/><line x1="60" y1="66" x2="60" y2="42" stroke="#D13410" stroke-width="2.5" stroke-linecap="round" transform="rotate(20 60 66)"/><circle cx="60" cy="66" r="4" fill="#333"/><text x="32" y="48" fill="#555" font-size="7" font-family="Syne,sans-serif">FREQ.</text><text x="72" y="48" fill="#555" font-size="7" font-family="Syne,sans-serif">VOLTS</text><rect x="26" y="75" width="68" height="6" rx="1" fill="#1A1A1A"/><text x="60" y="102" text-anchor="middle" fill="#555" font-size="8" font-family="Syne,sans-serif" letter-spacing="1">PANEL METER</text></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Panel & Electrical</span><span class="pr-tag mat">Analogue & Digital</span></div>
+              <div class="pr-name">Induction Furnace Panel Meter</div>
+              <div class="pr-desc">Rectangular analogue & digital display for monitoring voltage, current, frequency, and power. Industrial grade. Sold by Star India Enterprises.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Shape: Rectangular · Display: Analogue & Digital · Usage: Industrial · Made in India</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Induction Furnace Panel Meter','Panel & Electrical',['Shape','Rectangular'],['Display Type','Analogue & Digital'],['Usage','Industrial'],['Country of Origin','Made in India']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Induction Furnace Panel Meter','Panel & Electrical',['Shape','Rectangular'],['Display Type','Analogue & Digital'],['Usage','Industrial'],['Country of Origin','Made in India'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Induction Furnace Panel Meter" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('Induction Furnace Panel Meter','Panel & Electrical',['Shape','Rectangular'],['Display Type','Analogue & Digital'],['Usage','Industrial'],['Country of Origin','Made in India'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P5: Heat Exchanger -->
+        <div class="product-row reveal" data-cat="cooling" data-name="plate type heat exchanger">
+          <div class="product-row-img">
+            <svg viewBox="0 0 120 120"><rect x="10" y="30" width="16" height="60" rx="2" fill="#1A2530" stroke="#2E4060" stroke-width="1.5"/><rect x="94" y="30" width="16" height="60" rx="2" fill="#1A2530" stroke="#2E4060" stroke-width="1.5"/><rect x="26" y="22" width="68" height="12" rx="1" fill="#253040" stroke="#3A5070" stroke-width="1"/><rect x="26" y="86" width="68" height="12" rx="1" fill="#253040" stroke="#3A5070" stroke-width="1"/><line x1="26" y1="38" x2="94" y2="38" stroke="#4A88C0" stroke-width="2"/><line x1="26" y1="47" x2="94" y2="47" stroke="#D13410" stroke-width="1.5"/><line x1="26" y1="56" x2="94" y2="56" stroke="#4A88C0" stroke-width="2"/><line x1="26" y1="65" x2="94" y2="65" stroke="#D13410" stroke-width="1.5"/><line x1="26" y1="74" x2="94" y2="74" stroke="#4A88C0" stroke-width="2"/><line x1="26" y1="83" x2="94" y2="83" stroke="#D13410" stroke-width="1.5"/><text x="60" y="112" text-anchor="middle" fill="#777" font-size="7" font-family="Syne,sans-serif" letter-spacing="1">HEAT EXCHANGER</text></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Water System</span><span class="pr-tag mat">Gasketed</span></div>
+              <div class="pr-name">Plate Type Heat Exchanger</div>
+              <div class="pr-desc">GEA, Alfa Laval, Ytrantor brands. Gasketed plate type. For primary-secondary water cooling circuits in induction furnace systems.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Brands: GEA, Alfa Laval, Ytrantor · Type: Gasketed Plate · Application: Primary-Secondary Cooling</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Plate Type Heat Exchanger','Water System Spares',['Type','Gasketed Plate'],['Brands','GEA, Alfa Laval, Ytrantor'],['Application','Primary-Secondary Water Cooling'],['Country of Origin','Made in India']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Plate Type Heat Exchanger','Water System Spares',['Type','Gasketed Plate'],['Brands','GEA, Alfa Laval, Ytrantor'],['Application','Primary-Secondary Water Cooling'],['Country of Origin','Made in India'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Plate Type Heat Exchanger" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('Plate Type Heat Exchanger','Water System Spares',['Type','Gasketed Plate'],['Brands','GEA, Alfa Laval, Ytrantor'],['Application','Primary-Secondary Water Cooling'],['Country of Origin','Made in India'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P6: FRP Sheet -->
+        <div class="product-row reveal" data-cat="insulation" data-name="frp sheet fiberglass reinforced">
+          <div class="product-row-img">
+            <svg viewBox="0 0 120 120"><rect x="15" y="18" width="90" height="84" rx="1" fill="#1A1208" stroke="#2A1E08" stroke-width="1"/><rect x="15" y="18" width="90" height="10" rx="1" fill="#2A1E08"/><rect x="15" y="32" width="90" height="10" fill="#1E1608"/><rect x="15" y="46" width="90" height="10" fill="#2A1E08"/><rect x="15" y="60" width="90" height="10" fill="#1E1608"/><rect x="15" y="74" width="90" height="10" fill="#2A1E08"/><rect x="15" y="88" width="90" height="10" rx="1" fill="#1E1608"/><text x="60" y="112" text-anchor="middle" fill="#777" font-size="8" font-family="Syne,sans-serif" letter-spacing="1">FRP SHEET</text></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Insulation</span><span class="pr-tag mat">Polyester/Epoxy</span></div>
+              <div class="pr-name">FRP Sheet (Fiberglass Reinforced)</div>
+              <div class="pr-desc">Polyester and epoxy composite fiberglass reinforced plastic sheets. Used for coil inter-turn insulation, crucible door panels and thermistor applications.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Material: Polyester/Epoxy Composite · Application: Coil Inter-Turn Insulation · Made in India</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('FRP Sheet (Fiberglass Reinforced)','Insulation Materials',['Material','Polyester/Epoxy Composite'],['Application','Coil Inter-Turn Insulation'],['Usage','Crucible Door, Thermistors'],['Country of Origin','Made in India']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('FRP Sheet (Fiberglass Reinforced)','Insulation Materials',['Material','Polyester/Epoxy Composite'],['Application','Coil Inter-Turn Insulation'],['Usage','Crucible Door, Thermistors'],['Country of Origin','Made in India'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for FRP Sheet" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('FRP Sheet (Fiberglass Reinforced)','Insulation Materials',['Material','Polyester/Epoxy Composite'],['Application','Coil Inter-Turn Insulation'],['Usage','Crucible Door, Thermistors'],['Country of Origin','Made in India'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P7: Ceramic Rope -->
+        <div class="product-row reveal" data-cat="fibre" data-name="ceramic fiber rope">
+          <div class="product-row-img">
+            <svg viewBox="0 0 120 120"><ellipse cx="60" cy="72" rx="32" ry="30" fill="none" stroke="#C8760A" stroke-width="9" stroke-dasharray="5 2" opacity=".5"/><ellipse cx="60" cy="72" rx="18" ry="16" fill="none" stroke="#C8760A" stroke-width="6" stroke-dasharray="4 2" opacity=".35"/><circle cx="60" cy="72" r="8" fill="#1A1208"/><rect x="52" y="14" width="16" height="38" rx="8" fill="#C8760A" opacity=".65"/><text x="60" y="112" text-anchor="middle" fill="#777" font-size="7" font-family="Syne,sans-serif" letter-spacing="1">CERAMIC ROPE</text></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Ceramic & Fibre</span><span class="pr-tag mat">1200°C</span></div>
+              <div class="pr-name">Ceramic Fiber Rope</div>
+              <div class="pr-desc">Round profile ceramic fiber rope. White colour. Temperature rating up to 1200°C. Used for furnace door sealing and high-temperature gasket applications.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Profile: Round · Colour: White · Max Temperature: 1200°C · Application: Door Sealing</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Ceramic Fiber Rope','Ceramic & Fibre Products',['Profile','Round'],['Colour','White'],['Max Temperature','1200°C'],['Application','Furnace Door Sealing']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Ceramic Fiber Rope','Ceramic & Fibre Products',['Profile','Round'],['Colour','White'],['Max Temperature','1200°C'],['Application','Furnace Door Sealing'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Ceramic Fiber Rope" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('Ceramic Fiber Rope','Ceramic & Fibre Products',['Profile','Round'],['Colour','White'],['Max Temperature','1200°C'],['Application','Furnace Door Sealing'])">View details</button>
+          </div>
+        </div>
+
+        <!-- P8: Capacitor -->
+        <div class="product-row reveal" data-cat="electrical" data-name="induction furnace capacitor">
+          <div class="product-row-img">
+            <svg viewBox="0 0 120 120"><rect x="24" y="18" width="72" height="74" rx="3" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><rect x="32" y="26" width="56" height="32" rx="2" fill="#0D0D0D"/><ellipse cx="60" cy="42" rx="20" ry="12" fill="none" stroke="#D13410" stroke-width="1.5" opacity=".65"/><ellipse cx="60" cy="42" rx="12" ry="7" fill="none" stroke="#D13410" stroke-width="1" opacity=".45"/><rect x="32" y="62" width="56" height="8" rx="1" fill="#1A1A1A"/><rect x="32" y="73" width="32" height="5" rx="1" fill="#222"/><line x1="40" y1="92" x2="40" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/><line x1="60" y1="92" x2="60" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/><line x1="80" y1="92" x2="80" y2="104" stroke="#444" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <div class="product-row-body">
+            <div>
+              <div class="pr-tags"><span class="pr-tag cat">Panel & Electrical</span><span class="pr-tag mat">EPCOS / Arcotronics</span></div>
+              <div class="pr-name">Induction Furnace Capacitor</div>
+              <div class="pr-desc">EPCOS and Arcotronics brand capacitors. New and repair service available. Oil re-filling service included. Water-cooled type available.</div>
+            </div>
+            <div>
+              <div class="pr-specs">Brands: EPCOS, Arcotronics · Service: New & Repair · Cooling: Water Cooled Type</div>
+              <div class="pr-links">
+                <a href="#" class="pr-link" onclick="openModal('Induction Furnace Capacitor','Panel & Electrical',['Brands','EPCOS, Arcotronics'],['Service','New & Repair'],['Cooling','Water Cooled Type'],['Country of Origin','Made in India']); return false;">↗ Show more details</a>
+                <a href="#" class="pr-link" onclick="return false;">⬇ Download Datasheet</a>
+              </div>
+            </div>
+          </div>
+          <div class="pr-actions-col">
+            <button class="pr-quote-btn" onclick="openModal('Induction Furnace Capacitor','Panel & Electrical',['Brands','EPCOS, Arcotronics'],['Service','New & Repair'],['Cooling','Water Cooled Type'],['Country of Origin','Made in India'])">Get Quote</button>
+            <a href="https://wa.me/91?text=Hi, I need a quote for Induction Furnace Capacitor" class="pr-wa-btn" target="_blank"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            <button class="pr-detail-link" onclick="openModal('Induction Furnace Capacitor','Panel & Electrical',['Brands','EPCOS, Arcotronics'],['Service','New & Repair'],['Cooling','Water Cooled Type'],['Country of Origin','Made in India'])">View details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRID VIEW (hidden by default) -->
+      <div id="grid-view" style="display:none;" class="product-grid-view"></div>
+
+      <div style="padding: 32px 0; border-top: 1px solid var(--line2); text-align:center;">
+        <a href="#contact" class="btn-hero-primary" style="font-size:14px; padding:14px 36px;">Request Full Catalog — 145+ Products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCOVERY -->
+<section class="discovery-section">
+  <div class="wrap">
+    <div class="sec-label">You May Also Need</div>
+    <div class="sec-title" style="font-size:clamp(28px,3.5vw,44px);">Related Products</div>
+  </div>
+  <div class="discovery-scroll" style="padding-left:48px;">
+    <div class="disc-item"><div class="disc-cat">Water System</div><div class="disc-name">Carbon Free Hose Pipe</div></div>
+    <div class="disc-item"><div class="disc-cat">Electrical</div><div class="disc-name">Bussmann Fast Acting Fuse</div></div>
+    <div class="disc-item"><div class="disc-cat">Insulation</div><div class="disc-name">Silicon Bonded Mica Sheet</div></div>
+    <div class="disc-item"><div class="disc-cat">Electrical</div><div class="disc-name">Semikron SKKT273/16E</div></div>
+    <div class="disc-item"><div class="disc-cat">Core</div><div class="disc-name">Magnetic Yoke (CRGO)</div></div>
+    <div class="disc-item"><div class="disc-cat">Cooling</div><div class="disc-name">FRP Cooling Tower</div></div>
+    <div class="disc-item"><div class="disc-cat">Rubber</div><div class="disc-name">Neoprene Rubber Sheet</div></div>
+    <div class="disc-item"><div class="disc-cat">Hydraulic</div><div class="disc-name">Hydraulic Pressure Switch</div></div>
+    <div class="disc-item"><div class="disc-cat">Insulation</div><div class="disc-name">Ceramic Fiber Blanket</div></div>
+    <div class="disc-item"><div class="disc-cat">Electrical</div><div class="disc-name">Water Cooled Capacitor</div></div>
+    <div class="disc-item"><div class="disc-cat">Crane</div><div class="disc-name">Overhead Crane Spares</div></div>
+    <div class="disc-item"><div class="disc-cat">Electrical</div><div class="disc-name">Three Phase Rectifier MDS100</div></div>
+    <div class="disc-item"><div class="disc-cat">Insulation</div><div class="disc-name">Flexocoat 4515 Varnish</div></div>
+    <div class="disc-item"><div class="disc-cat">Water</div><div class="disc-name">Magnetic Flow Switch</div></div>
+  </div>
+</section>
+
+<!-- WORK SECTION -->
+<section class="work-section" id="work">
+  <div class="wrap">
+    <div class="work-inner">
+      <div>
+        <div class="sec-label">What We Do</div>
+        <div class="sec-title">The Work Behind<br>the Parts<br>You Trust</div>
+        <p class="sec-desc" style="margin-top:20px;">We make industrial sourcing simpler — from supply to support, with accuracy every step of the way.</p>
+        <div class="work-actions">
+          <a href="#catalog" class="btn-hero-primary" style="font-size:13px;padding:12px 24px;">View Catalog</a>
+        </div>
+      </div>
+      <div class="work-img-col">
+        <div class="work-img-card">
+          <svg width="200" height="200" viewBox="0 0 200 200">
+            <defs><radialGradient id="wg"><stop offset="0%" stop-color="#D13410" stop-opacity="0.3"/><stop offset="100%" stop-color="#D13410" stop-opacity="0"/></radialGradient></defs>
+            <circle cx="100" cy="100" r="90" fill="url(#wg)"/>
+            <rect x="50" y="60" width="100" height="80" rx="4" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+            <rect x="58" y="68" width="84" height="12" rx="2" fill="#CD7F32" opacity="0.85"/>
+            <rect x="58" y="84" width="84" height="12" rx="2" fill="#B8860B" opacity="0.8"/>
+            <rect x="58" y="100" width="84" height="12" rx="2" fill="#CD7F32" opacity="0.85"/>
+            <rect x="58" y="116" width="84" height="12" rx="2" fill="#B8860B" opacity="0.8"/>
+            <ellipse cx="100" cy="150" rx="50" ry="8" fill="rgba(209,52,16,0.15)"/>
+          </svg>
+          <div class="work-img-label">
+            <div class="wil-title">Star India Enterprises</div>
+            <div class="wil-sub">Induction Furnace Specialists</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="work-features">
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><div><div class="wf-title">Industrial Parts Supply</div><div class="wf-desc">We stock essential components across categories — all vetted for performance and reliability.</div></div></div>
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div><div><div class="wf-title">Catalogue-Based Ordering</div><div class="wf-desc">Browse our organized catalog and request parts directly using SKUs or keywords.</div></div></div>
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/></svg></div><div><div class="wf-title">Tech-Focused Support</div><div class="wf-desc">Our team helps match your system requirements with the right specs and tolerances.</div></div></div>
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg></div><div><div class="wf-title">Bulk & Repeat Fulfilment</div><div class="wf-desc">Whether one job or recurring orders, we help you stay ahead of inventory needs.</div></div></div>
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><div><div class="wf-title">Cross-Referencing & Alternatives</div><div class="wf-desc">We'll help you find compatible replacements for discontinued or hard-to-source parts.</div></div></div>
+          <div class="work-feat"><div class="wf-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div><div class="wf-title">Compliance & Documentation</div><div class="wf-desc">All parts come with proper datasheets, certifications, and technical references.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-img-panel">
+    <div class="about-img-bg-text">STAR<br>INDIA</div>
+    <div class="about-svg-pos">
+      <svg width="280" height="300" viewBox="0 0 280 300">
+        <defs><radialGradient id="ab-g"><stop offset="0%" stop-color="#D13410" stop-opacity="0.3"/><stop offset="100%" stop-color="#D13410" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="140" cy="150" r="120" fill="url(#ab-g)"/>
+        <rect x="55" y="130" width="170" height="110" rx="4" fill="#1A1A1A" stroke="#2A2A2A" stroke-width="1.5"/>
+        <rect x="75" y="90" width="38" height="58" rx="2" fill="#141414" stroke="#222" stroke-width="1.5"/>
+        <rect x="167" y="100" width="38" height="48" rx="2" fill="#141414" stroke="#222" stroke-width="1.5"/>
+        <ellipse cx="140" cy="150" rx="36" ry="13" fill="#D13410" opacity="0.45"/>
+        <ellipse cx="140" cy="145" rx="26" ry="9" fill="#E83C14" opacity="0.5"/>
+        <rect x="104" y="120" width="72" height="56" rx="3" fill="#1E1E1E" stroke="#2A2A2A" stroke-width="1.5"/>
+        <rect x="112" y="128" width="56" height="9" rx="2" fill="#CD7F32" opacity="0.85"/>
+        <rect x="112" y="141" width="56" height="9" rx="2" fill="#B8860B" opacity="0.8"/>
+        <rect x="112" y="154" width="56" height="9" rx="2" fill="#CD7F32" opacity="0.85"/>
+        <rect x="112" y="167" width="56" height="9" rx="2" fill="#B8860B" opacity="0.8"/>
+        <rect x="106" y="228" width="68" height="28" rx="2" fill="#D13410"/>
+        <text x="140" y="247" text-anchor="middle" fill="white" font-size="11" font-family="Syne,sans-serif" font-weight="800" letter-spacing="2">STAR INDIA</text>
+      </svg>
+    </div>
+  </div>
+  <div class="about-text-panel">
+    <div class="sec-label">About Us</div>
+    <div class="sec-title">Built for the<br>Industries That<br>Build Everything</div>
+    <div class="about-points">
+      <div class="apoint"><div class="ap-num">01</div><div><div class="ap-title">Complete Induction Furnace Supply</div><div class="ap-desc">From coils to IGBT modules, capacitors, yokes, water system spares — every part that keeps your furnace running.</div></div></div>
+      <div class="apoint"><div class="ap-num">02</div><div><div class="ap-title">All Major Brands Supported</div><div class="ap-desc">Compatible with Inductotherm, Electrotherm, Ajax and all leading induction furnace manufacturers.</div></div></div>
+      <div class="apoint"><div class="ap-num">03</div><div><div class="ap-title">Technical Support Included</div><div class="ap-desc">Our team helps match components to exact specs, reducing sourcing time and operational downtime.</div></div></div>
+    </div>
+    <div class="about-biz-grid">
+      <div class="abiz"><div class="abiz-label">Business Type</div><div class="abiz-val">Supplier & Trader</div></div>
+      <div class="abiz"><div class="abiz-label">Specialisation</div><div class="abiz-val">Induction Furnaces</div></div>
+      <div class="abiz"><div class="abiz-label">Supply Area</div><div class="abiz-val">Pan India</div></div>
+      <div class="abiz"><div class="abiz-label">Total Products</div><div class="abiz-val">145+ SKUs</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-strip-pattern"></div>
+  <div class="cta-inner">
+    <div class="cta-title">Need the Right Part?<br>We'll Help You Find It.</div>
+    <div class="cta-btns">
+      <a href="#contact" class="btn-white">Contact Now</a>
+      <a href="https://wa.me/919893070906" class="btn-wa-cta" target="_blank">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="wrap">
+    <div class="contact-inner">
+      <div>
+        <div class="sec-label">Get in Touch</div>
+        <div class="sec-title" style="font-size:clamp(32px,4vw,52px);">Request a<br>Quote Today</div>
+        <div class="contact-info-list">
+          <div class="ci-row"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-val">+91 98930 70906</div></div></div>
+          <div class="ci-row"><div class="ci-icon" style="color:var(--green)">💬</div><div><div class="ci-label">WhatsApp</div><div class="ci-val" style="color:var(--green)">+91 98930 70906</div></div></div>
+          <div class="ci-row"><div class="ci-icon">📍</div><div><div class="ci-label">Address</div><div class="ci-val">3/803, Opp. Maharashtra Bhawan, Geeta Nagar, Choubey Colony, Samta Colony, Raipur, Chhattisgarh 492009</div></div></div>
+          <div class="ci-row"><div class="ci-icon">✉️</div><div><div class="ci-label">Email</div><div class="ci-val">starindiaenterprises.in@gmail.com</div></div></div>
+          <div class="ci-row"><div class="ci-icon" style="color:#5A9F5A">✓</div><div><div class="ci-label">GST Status</div><div class="ci-val" style="color:#5A9F5A;font-weight:600;">Verified Supplier</div></div></div>
+          <div class="ci-row"><div class="ci-icon">🕐</div><div><div class="ci-label">Business Hours</div><div class="ci-val">Mon–Sat: 9:00 AM – 6:30 PM</div></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="form-title">Send an Enquiry</div>
+        <div class="form-grid">
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">Your Name *</label><input type="text" class="form-input" placeholder="Rajesh Kumar" id="f-name"></div>
+            <div class="form-group"><label class="form-label">Company</label><input type="text" class="form-input" placeholder="ABC Steel Plant" id="f-co"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">Phone / WhatsApp *</label><input type="tel" class="form-input" placeholder="+91 98765 43210" id="f-phone"></div>
+            <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="you@company.com" id="f-email"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Product Category *</label>
+            <select class="form-input" id="f-cat">
+              <option value="">Select category...</option>
+              <option>Furnace Core Components (Coil, Yoke, Crucible)</option>
+              <option>Panel & Electrical (IGBT, Thyristor, Capacitor)</option>
+              <option>Water System Spares (Heat Exchanger, Flow Switch)</option>
+              <option>Insulation Materials (FRP, Mica, Ceramic)</option>
+              <option>Ceramic & Fibre Products</option>
+              <option>Rubber & PTFE Products</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group"><label class="form-label">Requirement Details *</label><textarea class="form-input" placeholder="Describe the product, quantity, specs, brand preference..." id="f-msg"></textarea></div>
+          <button class="btn-submit" onclick="submitForm()">Submit Enquiry <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></button>
+          <p style="font-size:11px;color:var(--muted);text-align:center;">We respond within 2 hours · Mon–Sat 9 AM – 6:30 PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <a href="#" class="logo"><div class="logo-mark">SI</div><div><div class="logo-name" style="color:white;">Star India Enterprises</div><span class="logo-sub">Induction Furnace Specialists</span></div></a>
+        <div class="footer-desc">Your trusted partner for induction furnace spare parts and industrial materials. Serving steel plants, foundries, and manufacturers across India.</div>
+        <div class="footer-gst">✓ GST Verified Supplier</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#catalog">Catalog</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Categories</div>
+        <ul class="footer-links">
+          <li><a href="#">Furnace Core</a></li>
+          <li><a href="#">Panel & Electrical</a></li>
+          <li><a href="#">Water System</a></li>
+          <li><a href="#">Insulation</a></li>
+          <li><a href="#">Ceramic & Fibre</a></li>
+          <li><a href="#">Rubber & PTFE</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+919893070906">📞 +91 98930 70906</a></li>
+          <li><a href="https://wa.me/919893070906" target="_blank">💬 WhatsApp</a></li>
+          <li><a href="mailto:starindiaenterprises.in@gmail.com">✉️ Email</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+          <li style="color:rgba(255,255,255,0.2);font-size:12px;margin-top:8px;">Mon–Sat: 9 AM – 6:30 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Star India Enterprises. All rights reserved.</div>
+      <div class="footer-copy">Induction Furnace Spare Parts · Pan India</div>
+    </div>
+  </div>
+</footer>
+
+<!-- WA STICKY -->
+<a href="https://wa.me/919893070906" class="wa-sticky" target="_blank">
+  <div class="wa-tip">Chat on WhatsApp</div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-body">
+      <div class="modal-img-area">
+        <svg id="modal-svg" width="130" height="130" viewBox="0 0 130 130"><circle cx="65" cy="65" r="50" fill="#111" stroke="#2A2A2A" stroke-width="1.5"/><circle cx="65" cy="65" r="30" fill="#D13410" opacity="0.2"/><circle cx="65" cy="65" r="12" fill="#D13410" opacity="0.5"/></svg>
+      </div>
+      <div class="modal-text-area">
+        <div class="modal-product-cat" id="m-cat">Category</div>
+        <div class="modal-product-name" id="m-name">Product Name</div>
+        <div class="modal-sold-by">Sold By — <strong>Star India Enterprises</strong></div>
+        <div class="modal-specs-list" id="m-specs"></div>
+        <div class="modal-actions-row">
+          <a href="https://wa.me/919893070906" class="btn-wa-nav" target="_blank" style="font-size:12px;padding:10px 16px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Quote
+          </a>
+          <a href="tel:+919893070906" class="btn-call">📞 Call</a>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <span class="modal-footer-label">Get Best Quote — Enter Mobile Number</span>
+      <div class="modal-quote-row">
+        <input type="tel" class="modal-phone-input" placeholder="🇮🇳 +91 Enter mobile number" id="modal-phone">
+        <button class="btn-hero-primary" style="font-size:13px;padding:10px 20px;white-space:nowrap;" onclick="submitModalQuote()">Get Quote Now</button>
+      </div>
+      <div class="modal-note">We will contact you on this number · Sold by Star India Enterprises</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Reveal on scroll
+const rev = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); }), {threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el => rev.observe(el));
+
+// Active filters state
+let activeFilters = new Set();
+
+function toggleFilter(cat, el) {
+  const box = el.querySelector('.fi-box');
+  if(activeFilters.has(cat)) { activeFilters.delete(cat); box.classList.remove('checked'); }
+  else { activeFilters.add(cat); box.classList.add('checked'); }
+  applyFilters();
+}
+
+function filterCat(cat) {
+  activeFilters.clear();
+  document.querySelectorAll('.fi-box').forEach(b => b.classList.remove('checked'));
+  activeFilters.add(cat);
+  const box = document.getElementById('fi-'+cat);
+  if(box) box.classList.add('checked');
+  applyFilters();
+  document.getElementById('catalog').scrollIntoView({behavior:'smooth'});
+}
+
+function clearFilters() {
+  activeFilters.clear();
+  document.querySelectorAll('.fi-box').forEach(b => b.classList.remove('checked'));
+  applyFilters();
+}
+
+function searchProducts(val) {
+  const v = val.toLowerCase();
+  document.querySelectorAll('.product-row').forEach(row => {
+    const name = row.dataset.name || '';
+    row.style.display = name.includes(v) ? '' : 'none';
+  });
+  updateCount();
+}
+
+function applyFilters() {
+  document.querySelectorAll('.product-row').forEach(row => {
+    const cat = row.dataset.cat;
+    row.style.display = (activeFilters.size === 0 || activeFilters.has(cat)) ? '' : 'none';
+  });
+  updateCount();
+  updateChips();
+}
+
+function updateCount() {
+  const visible = document.querySelectorAll('.product-row:not([style*="none"])').length;
+  document.getElementById('products-count').textContent = visible + ' product' + (visible !== 1 ? 's' : '') + ' found';
+}
+
+function updateChips() {
+  const chips = document.getElementById('active-chips');
+  chips.innerHTML = '';
+  activeFilters.forEach(f => {
+    const names = {core:'Furnace Core',electrical:'Panel & Electrical',cooling:'Water System',insulation:'Insulation',fibre:'Ceramic & Fibre',rubber:'Rubber & PTFE'};
+    const c = document.createElement('div');
+    c.className = 'active-filter';
+    c.innerHTML = '× ' + (names[f]||f);
+    c.onclick = () => { activeFilters.delete(f); const b=document.getElementById('fi-'+f); if(b) b.classList.remove('checked'); applyFilters(); };
+    chips.appendChild(c);
+  });
+}
+
+// View toggle
+let currentView = 'list';
+function setView(v) {
+  currentView = v;
+  document.getElementById('list-view').style.display = v==='list' ? '' : 'none';
+  document.getElementById('grid-view').style.display = v==='grid' ? '' : 'none';
+  document.getElementById('list-btn').classList.toggle('active', v==='list');
+  document.getElementById('grid-btn').classList.toggle('active', v==='grid');
+}
+
+// Modal
+function openModal(name, cat, ...pairs) {
+  document.getElementById('m-name').textContent = name;
+  document.getElementById('m-cat').textContent = cat;
+  const specs = document.getElementById('m-specs');
+  specs.innerHTML = '';
+  for(let i=0;i<pairs.length;i+=2) {
+    if(pairs[i] && pairs[i+1]) {
+      const r = document.createElement('div');
+      r.className = 'mspec-row';
+      r.innerHTML = `<span class="mspec-label">${pairs[i]}</span><span class="mspec-val">${pairs[i+1]}</span>`;
+      specs.appendChild(r);
+    }
+  }
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() { document.getElementById('modal').classList.remove('open'); document.body.style.overflow = ''; }
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeModal(); });
+function submitModalQuote() {
+  const ph = document.getElementById('modal-phone').value;
+  const nm = document.getElementById('m-name').textContent;
+  if(!ph) { alert('Please enter your mobile number'); return; }
+  alert(`Thank you!\nWe will contact you at ${ph} with a quote for:\n${nm}\n\nExpect contact within 2 hours (Mon–Sat 9 AM – 6:30 PM)`);
+  closeModal();
+}
+function submitForm() {
+  const n = document.getElementById('f-name').value;
+  const p = document.getElementById('f-phone').value;
+  if(!n||!p) { alert('Please fill in your name and phone number'); return; }
+  alert(`Enquiry submitted! Thank you, ${n}.\nWe'll contact you at ${p} within 2 hours.`);
+}
+
+// Init count
+updateCount();
+</script>
+</body>
+</html>
